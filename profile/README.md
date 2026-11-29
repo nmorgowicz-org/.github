@@ -12,19 +12,19 @@ My personal GitHub profile is [@nmorgowicz](https://github.com/nmorgowicz). Upst
 
 <!-- PROJECTS:START -->
 
-**2 public projects** · ⭐ 3 stars · Forks 0
+**2 public projects** · ⭐ 4 stars · Forks 0
 
 ### [persona-forge](https://github.com/nmorgowicz-org/persona-forge)
 
 Open-source voice-cloning and voice-design studio with OmniVoice accent audition, Stitch Studio, and an OpenAI-compatible TTS API.
 
-Python · ⭐ 2 · Forks 0 · Last pushed 2026-11-28
+Python · ⭐ 3 · Forks 0 · Last pushed 2026-11-29
 
 ### [local-llm-foundry](https://github.com/nmorgowicz-org/local-llm-foundry)
 
 AI runtime loader and model-management control center for local LLM deployments.
 
-Rust · ⭐ 1 · Forks 0 · Last pushed 2026-11-27
+Rust · ⭐ 1 · Forks 0 · Last pushed 2026-11-29
 
 <!-- PROJECTS:END -->
 
