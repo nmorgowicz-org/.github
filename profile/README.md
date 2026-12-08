@@ -18,7 +18,7 @@ My personal GitHub profile is [@nmorgowicz](https://github.com/nmorgowicz). Upst
 
 Open-source voice-cloning and voice-design studio with OmniVoice accent audition, Stitch Studio, and an OpenAI-compatible TTS API.
 
-Python · ⭐ 3 · Forks 0 · Last pushed 2026-12-07
+Python · ⭐ 3 · Forks 0 · Last pushed 2026-12-08
 
 ### [local-llm-foundry](https://github.com/nmorgowicz-org/local-llm-foundry)
 
